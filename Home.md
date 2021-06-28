@@ -16,3 +16,5 @@ O sistema contem os Módulos:
 * Transportes
 * Vendas
 
+Caso queira saber mais sobre o projeto, e até mesmo colaborar com ele:
+Você pode começar por [Estrutura do Projeto](https://github.com/stdmedoth/pedidos/wiki/Estrutura-do-Projeto)
