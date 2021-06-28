@@ -11,7 +11,7 @@ COMERCIALIZAÇÃO ou ADEQUAÇÃO A UM DETERMINADO FIM.
 Veja o
 GNU General Public License para mais detalhes.
 
-O sistema contem os Módulos: 
+O software está em fase inicial de desenvolvimento, porém já contem os Módulos: 
 * Cadastros
 * Compras
 * Estoque
