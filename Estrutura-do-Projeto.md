@@ -1,8 +1,15 @@
 ## Estrutura do Projeto
 
-A estrutura do projeto foi feita seguindo os módulos pastas, 
+A estrutura do projeto foi criada utilizando módulos como pastas, 
 de forma que fique fácil e organizado o entendimento sobre o funcionamento do código.
-Exemplo.
+Foi utilizado o modelo
+
+
+* Modulos -> src/Modulo.dir/
+* ações  -> src/Modulo.dir/ação.c
+* campos  -> src/Modulo.dir/campos/campo.c
+
+**Exemplo:**
 
 ### Cotações de Preços para fornecedores
 
@@ -19,4 +26,3 @@ Exemplo.
 * src/Compras/cotacoes/campos/*.c
 
 Praticamente todo o projeto foi feito seguindo as regras acima, então não há tanta dificuldade a respeito desse requisito. 
-
