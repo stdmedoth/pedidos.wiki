@@ -6,5 +6,5 @@
 **Prontinho! servidor pedidos instalado e pronto para uso.**
 
 Caso esteja utilizando uma de nossas ultimas versões, 
-as tabelas serão criadas e atualizadas automaticamente durante o primeiro acesso 
- 
+as tabelas serão criadas e atualizadas automaticamente durante o primeiro acesso (scripts sql em data/sql_scripts/). 
+
