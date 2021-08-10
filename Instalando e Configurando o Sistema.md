@@ -2,7 +2,7 @@
 
 ## Dependências Linux
 
-No linux a instalação do sistema é bem simples, é necessário apenas instalar as bibliotecas e dependencias do sistema.
+No linux a instalação do sistema é bem simples, primeiramente é necessário instalar as bibliotecas e dependencias do sistema.
 
 libgtk3, libxml2, libcurl e json-glib.
 
