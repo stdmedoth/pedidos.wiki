@@ -1,7 +1,7 @@
 # Instalação Banco de dados
 
 1. Instalar um servidor compatível com o mysql (Mysql Server, MariaDB, etc).
-2. Configurar arquivo de servidor /data/server.xml
+2. Configurar arquivo de servidor /data/server.xml (após instalação deverá ir para a pasta destino de instalação do sistema)
 
 **Prontinho! servidor pedidos instalado e pronto para uso.**
 
